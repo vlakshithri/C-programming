@@ -1,4 +1,4 @@
-V.LAKSHITHRI | C Programming Lab
+Velamuri LAKSHITHRI | C Programming Lab
 
 «Learning to think. Building to solve.»
 
@@ -70,7 +70,7 @@ This repository will grow as I explore new programming concepts, improve existin
 
 ABOUT THE AUTHOR
 
-V. Lakshithri
+Velamuri Lakshithri
 B.Tech – Computer Science and Engineering
 
 Building my foundation, one program at a time.
