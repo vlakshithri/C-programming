@@ -1,4 +1,4 @@
-Velamuri LAKSHITHRI | C Programming Lab
+VELAMURI LAKSHITHRI | C Programming Lab
 
 «Learning to think. Building to solve.»
 
